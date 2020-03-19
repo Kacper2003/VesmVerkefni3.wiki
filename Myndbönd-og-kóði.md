@@ -7,3 +7,5 @@
 ## Nafn og dagsetning
 
 [Myndband](https://youtu.be/lsnvWUsEJPc)
+
+[Kóði](https://github.com/Kacper2003/VesmVerkefni3/blob/master/KacperDate.ino)
