@@ -3,3 +3,5 @@
 **Spurning 2:** Hann leyfir okkur að velja okkur að velja **Instruction mode** eða **Character mode**.
 
 **Spurning 3:** Því þessi pinni stjórnar read/write mode, og allt fer í klessu ef við setjum read á verkefnið sem við gerðum.
+
+**Spurning 4:** **32**, 16 í efri og 16 í neðri dálkinum.
