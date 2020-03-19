@@ -5,3 +5,5 @@
 **Spurning 3:** Því þessi pinni stjórnar read/write mode, og allt fer í klessu ef við setjum read á verkefnið sem við gerðum.
 
 **Spurning 4:** **32**, 16 í efri og 16 í neðri dálkinum.
+
+**Spurning 5:** Við erum að flytja gögn úr arduino yfir í LCD display'ið, og það er bara betra en að nota einn eða tvo pinna.
