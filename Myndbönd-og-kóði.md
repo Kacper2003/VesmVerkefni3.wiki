@@ -1,3 +1,9 @@
-[Myndband 1](https://youtu.be/xVVQmTPJHDM)
+## Hello, world!
+
+[Myndband](https://youtu.be/xVVQmTPJHDM)
 
 [Kóði](https://github.com/Kacper2003/VesmVerkefni3/blob/master/HelloWorld.ino)
+
+## Nafn og dagsetning
+
+[Myndband](https://youtu.be/lsnvWUsEJPc)
