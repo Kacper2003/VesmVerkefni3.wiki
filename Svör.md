@@ -1,1 +1,1 @@
-*Spurning 1*
+**Spurning 1: ** Character LCD einkennast með því að þeir displaya 5x7 reiti, þannig þeir eru mjög góðir fyrir texta, en Graphical LCD eru oftast miklu stærri og eru þá góðir fyrir allskonar stærri myndir.
