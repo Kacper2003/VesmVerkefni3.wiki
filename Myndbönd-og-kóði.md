@@ -1,1 +1,1 @@
- * [Myndband 1](https://youtu.be/xVVQmTPJHDM)
+[Myndband 1](https://youtu.be/xVVQmTPJHDM)
