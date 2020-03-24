@@ -8,3 +8,14 @@
 **Spurning 4:** **32**, 16 í efri og 16 í neðri dálkinum.
 
 **Spurning 5:** Við erum að flytja gögn úr arduino yfir í LCD display'ið, og það er bara betra en að nota einn eða tvo pinna.
+
+## 3.2
+**Spurning 1:** DC motor þarf bara einn DC straum, Stepper motors eru með tvær eða fleiri aðskildar spólur sem þarf að knýja í tiltekinni röð.
+
+**Spurning 2:** Servo motor þarf signal frá microcontroler og eru flestir takmarkaða hreyfingu en geta verið hreyfðir í nákvæma stöðu.
+
+**Spurning 3:** Switcha snúrunum sem tengjast DC mótorinum.
+
+**Spurning 4:** Transistor tekur lítið magn af straumi og magnar það.
+
+**Spurning 5:** 
