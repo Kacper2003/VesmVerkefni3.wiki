@@ -17,3 +17,5 @@
 ### DC motor
 
 [Myndband](https://youtu.be/TcgU2nDXP7o)
+
+[Kóði](https://github.com/Kacper2003/VesmVerkefni3/blob/master/DCmotor.ino)
