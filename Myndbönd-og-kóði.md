@@ -27,3 +27,5 @@
 [Myndband](https://youtu.be/tsZI9dUCUp0)
 
 [Kóði](https://github.com/Kacper2003/VesmVerkefni3/blob/master/H-Bridge.ino)
+
+[Tinkercad](https://www.tinkercad.com/things/aVJVSqCJVxW)
