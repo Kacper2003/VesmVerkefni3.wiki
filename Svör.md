@@ -29,4 +29,9 @@
 
 **Spurning 3:** AnalogWrite stjórnar hraðanum, in1Pin og in2Pin stjórna áttinni sem mótorinn snýst í, valuein eru alltaf andstæða, ef in1Pin er HIGH þá er in2Pin LOW og öfugt.
 
-###3 
+### 3 
+**Brushed DC motor** T.d. í leikfangi þar sem þeir eru léttir, ódýrir og frekar hæfir.
+
+**Brushless DC motor** T.d. í tölvuviftu því þeir eru mjög hæfir og lágværir.
+
+**Stepper motor** T.d. í einhverjum robot þar sem þeir eru mjög nákvæmir (hægt að stilla ákveðið position).
