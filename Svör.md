@@ -19,3 +19,14 @@
 **Spurning 4:** Transistor tekur lítið magn af straumi og magnar það.
 
 **Spurning 5:** 
+
+##3.3
+
+###2
+**Spurning 1:** Það er hægt að tengja hann við mótora sem nota mismunandi straum og spennu.
+
+**Spurning 2:** L293D getur veitt miklu meiri kraft en L293
+
+**Spurning 3:** AnalogWrite stjórnar hraðanum, in1Pin og in2Pin stjórna áttinni sem mótorinn snýst í, valuein eru alltaf andstæða, ef in1Pin er HIGH þá er in2Pin LOW og öfugt.
+
+###3 
