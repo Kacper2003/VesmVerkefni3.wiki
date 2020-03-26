@@ -20,9 +20,9 @@
 
 **Spurning 5:** 
 
-##3.3
+## 3.3
 
-###2
+### 2
 **Spurning 1:** Það er hægt að tengja hann við mótora sem nota mismunandi straum og spennu.
 
 **Spurning 2:** L293D getur veitt miklu meiri kraft en L293
